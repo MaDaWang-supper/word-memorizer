@@ -41,13 +41,11 @@
 
 ## 📊 词典数据
 
-本项目使用 ECDICT 简明英汉词典数据。由于数据文件较大（约 64MB），未包含在仓库中。
+本项目使用 ECDICT 简明英汉词典数据。由于数据文件较大（约 64MB），压缩包形式存放。
 
-**获取方式：**
-- 从 [Releases](../../releases) 页面下载 `ecdict.csv`
-- 或自行从 [skywind3000/ECDICT](https://github.com/skywind3000/ECDICT) 获取
 
-将下载的 `ecdict.csv` 放入 `sql/` 目录即可。
+
+将下载的`ecdict.zip` 解压成 `ecdict.csv` 放入 `sql/` 目录即可。
 
 ## 🛠️ 技术栈
 
